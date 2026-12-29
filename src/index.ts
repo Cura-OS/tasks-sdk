@@ -11,14 +11,11 @@
 // `createClient()` from `@hey-api/client-fetch`.
 //
 // Events: the snake_case envelope wire-types (the canonical envelope; do NOT
-// camelCase) for the event-consumer surface, plus the clinical alert-type
-// catalog types (`ClinicalAlertPayload`, `EscalationRung`, XSRC-E4-10).
+// camelCase) for the event-consumer surface.
 
 export * from './rest';
 export { client } from './rest/client.gen';
 export type {
   TasksEventPayload,
   EventHeaders,
-  ClinicalAlertPayload,
-  EscalationRung,
 } from './events.gen';
